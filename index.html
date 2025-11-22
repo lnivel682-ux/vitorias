@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desempenho</title>
+    <link rel="stylesheet" href="estilo/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistema de Resultados</h1>
+    </header>
+
+    <main>
+
+        <div class="buttons">
+            <button onclick="addResultado('V')">Vitória</button>
+            <button onclick="addResultado('D')">Derrota</button>
+            <button onclick="resetar()">Resetar</button>
+        </div>
+
+        <h2>Tabela de Jogos</h2>
+
+        <div class="tabelas-duplas">
+            <table class="tabela-jogos" id="tabelaColuna1">
+                <tr>
+                    <th>Jogo</th>
+                    <th>Resultado</th>
+                </tr>
+            </table>
+
+            <table class="tabela-jogos" id="tabelaColuna2">
+                <tr>
+                    <th>Jogo</th>
+                    <th>Resultado</th>
+                </tr>
+            </table>
+        </div>
+
+        <h2>Contador</h2>
+        <p id="contador" class="contador">Vitórias: 0 | Derrotas: 0</p>
+
+        <h2>Gráfico</h2>
+
+        <div class="grafico">
+            <div class="barra vitoria-barra" id="barraVitoria"></div>
+            <div class="barra derrota-barra" id="barraDerrota"></div>
+        </div>
+
+    </main>
+
+    <div class="video-container">
+        <iframe 
+            src="https://www.youtube.com/embed/HjaAO01YQ6k?si=KXl76yeDZrjp1cCr"
+            title="YouTube video player"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
